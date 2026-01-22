@@ -4,9 +4,9 @@ import { toast } from 'react-toastify';
 
 const notify = (e) => toast(e);
 
-const BASE_URL = 'https://book-doctors-appointment.onrender.com/api/v1/doctors/';
+const BASE_URL = 'https://doctor-appointment-api-27sb.onrender.com/api/v1/doctors/';
 
-const BASE_USERS_URL = 'https://book-doctors-appointment.onrender.com/api/v1/users/';
+const BASE_USERS_URL = 'https://doctor-appointment-api-27sb.onrender.com/api/v1/users/';
 
 export const fetchDoctors = createAsyncThunk('doctors/fetchDoctors', async () => {
   const response = await axios.get(BASE_URL);
